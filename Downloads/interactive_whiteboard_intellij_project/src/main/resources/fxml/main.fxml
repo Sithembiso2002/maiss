@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.canvas.Canvas?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.whiteboard.Controller">
+
+    <!-- TOP TOOLBAR (existing) -->
+    <top>
+        <ToolBar>
+            <Label text="Brush:"/>
+            <ColorPicker fx:id="colorPicker"/>
+            <Label text="Size:"/>
+            <Slider fx:id="brushSize" min="1" max="30" prefWidth="120"/>
+            <Separator orientation="VERTICAL"/>
+            <Button fx:id="addTextBtn" text="Add Text" onAction="#onAddText"/>
+            <Button fx:id="insertImageBtn" text="Insert Image" onAction="#onInsertImage"/>
+            <Button fx:id="insertMediaBtn" text="Insert Media" onAction="#onInsertMedia"/>
+            <Separator orientation="VERTICAL"/>
+            <Button fx:id="undoBtn" text="Undo" onAction="#onUndo"/>
+            <Button fx:id="clearBtn" text="Clear" onAction="#onClear"/>
+            <Button fx:id="savePngBtn" text="Save PNG" onAction="#onSavePng"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Label fx:id="statusLabel" text="Ready"/>
+        </ToolBar>
+    </top>
+
+    <!-- LEFT TOOLBOX (newly added) -->
+    <left>
+        <VBox spacing="10" prefWidth="200" style="-fx-background-color: #f0f0f0; -fx-padding: 10;">
+            <children>
+                <Label text="Tools"/>
+                <Button text="Pen" fx:id="penBtn"/>
+                <Button text="Eraser" fx:id="eraserBtn"/>
+                <Button text="Add Note" fx:id="notesBtn"/>
+            </children>
+        </VBox>
+    </left>
+
+    <!-- CENTER WHITEBOARD (existing) -->
+    <center>
+        <Pane fx:id="layerPane">
+            <Canvas fx:id="canvas" width="1000" height="600"/>
+        </Pane>
+    </center>
+
+    <!-- RIGHT MEDIA PANEL (newly added) -->
+    <right>
+        <VBox spacing="10" style="-fx-background-color: #eeeeee; -fx-padding: 10;" fx:id="mediaPanel"/>
+    </right>
+
+</BorderPane>

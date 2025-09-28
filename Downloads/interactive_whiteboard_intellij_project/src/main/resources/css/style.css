@@ -1,0 +1,62 @@
+.root {
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-background-color:#ffffff;
+}
+.tool-bar {
+    -fx-background-color: linear-gradient(#ffffff, #28bd84);
+     -fx-background-color:"BLUE";
+
+
+}
+.button {
+    -fx-background-radius: 6px;
+    -fx-padding: 6px 10px;
+    -fx-pref-width: 110px;
+    -fx-pref-height: 80px;
+    -fx-font-size: 15px;
+    -fx-alignment: center;
+
+}
+.media-control {
+    -fx-background-color: rgba(0, 0, 8, 0.6);
+    -fx-padding: 10px;
+    -fx-background-radius: 8px;
+    -fx-spacing: 8px;
+}
+
+.play-button {
+    -fx-background-color: linear-gradient(#3c3c3c, #1a1a1a);
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5px;
+    -fx-padding: 6px 12px;
+}
+
+.time-slider, .volume-slider {
+    -fx-pref-width: 150px;
+}
+.time-slider .track, .volume-slider .track {
+    -fx-background-color: #555;
+    -fx-background-radius: 4px;
+}
+
+.time-slider .thumb, .volume-slider .thumb {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 50%;
+    -fx-effect: dropshadow( gaussian , rgba(0,0,0,0.3) , 3,0,0,1 );
+}
+
+.play-button:hover {
+    -fx-background-color: linear-gradient(#505050, #2a2a2a);
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+}
+.label {
+    -fx-font-weight: 600;
+}
+
